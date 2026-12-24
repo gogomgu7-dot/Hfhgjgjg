@@ -1641,5 +1641,4 @@ jobs:
           gh release create "apk-${{ github.run_number }}.${{ github.run_attempt }}" AIBrowser.apk \
             --title "AI Browser, сборка ${{ github.run_number }}" \
             --notes "Скачай AIBrowser.apk и установи на телефон."
-defaults:
     
